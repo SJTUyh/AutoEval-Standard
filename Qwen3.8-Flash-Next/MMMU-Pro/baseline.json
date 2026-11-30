@@ -1,0 +1,15 @@
+{
+  "benchmark": "MMMU-Pro",
+  "metric": "accuracy",
+  "metric_display": "Accuracy",
+  "unit": "percent",
+  "median": 77.1,
+  "tolerance": null,
+  "range": null,
+  "source": {
+    "type": "wiki",
+    "url": "https://github.com/llauren48/AutoEval-Platform/wiki/%E6%B5%8B%E8%AF%84%E5%9F%BA%E7%BA%BF/1d562888690c564b0678aa5ce1a6cddf776746d5",
+    "section": "Qwen3.8-Flash-Next / MMMU-Pro",
+    "setting": "Wiki 未列出该基准的采样参数。"
+  }
+}

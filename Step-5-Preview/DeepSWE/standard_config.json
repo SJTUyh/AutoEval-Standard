@@ -1,0 +1,16 @@
+{
+  "tool": "ais_bench",
+  "subcommand": "harbor_agent",
+  "params": {
+    "agent_name": "swe-agent",
+    "path": "/data/deep-swe/tasks",
+    "dataset_abbr": "harbor_deepswe-v1.1",
+    "environment_type": "docker",
+    "llm_kwargs": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 0,
+      "reasoning_effort": "high"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "benchmark": "MMMU-Pro",
+  "metric": "accuracy",
+  "metric_display": "mean@2",
+  "unit": "percent",
+  "median": 77.66,
+  "tolerance": null,
+  "range": null,
+  "source": {
+    "type": "wiki",
+    "url": "https://github.com/llauren48/AutoEval-Platform/wiki/%E6%B5%8B%E8%AF%84%E5%9F%BA%E7%BA%BF/1d562888690c564b0678aa5ce1a6cddf776746d5",
+    "section": "Mistral-Large-4-1T-A52B / MMMU-Pro",
+    "setting": "temperature=1.0，top_p=0.95，禁用 top_k，无固定 seed，reasoning_effort=medium。按 mean@2 汇总。"
+  }
+}

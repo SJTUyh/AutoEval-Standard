@@ -4,11 +4,11 @@
   "params": {
     "model_type": "vllm_api_general_chat",
     "datasets": [
-      "mmmu_pro_options10_gen"
+      "mmmu_pro_options10_base64_gen"
     ],
     "generation_kwargs": {
       "temperature": 1.0,
-      "top_p": 0.95,
+      "top_p": 1.0,
       "reasoning_effort": "max"
     },
     "max_out_len": 262144

@@ -4,15 +4,16 @@
   "params": {
     "agent_name": "mini-swe-agent",
     "agent_kwargs": {
-      "reasoning_effort": "max"
+      "reasoning_effort": "max",
+      "version": "2.4.5"
     },
     "llm_kwargs": {
       "max_tokens": 262144,
       "temperature": 1.0,
-      "top_p": 1.0
+      "top_p": 0.95
     },
     "model_info": {
-      "max_input_tokens": 1048576,
+      "max_input_tokens": 524288,
       "max_output_tokens": 262144,
       "input_cost_per_token": 0.0,
       "output_cost_per_token": 0.0

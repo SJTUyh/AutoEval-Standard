@@ -1,0 +1,15 @@
+{
+  "benchmark": "DeepSWE v1.1",
+  "metric": "resolved_rate",
+  "metric_display": "Resolved",
+  "unit": "percent",
+  "median": 67.7,
+  "tolerance": null,
+  "range": null,
+  "source": {
+    "type": "wiki",
+    "url": "https://github.com/llauren48/AutoEval-Platform/wiki/%E6%B5%8B%E8%AF%84%E5%9F%BA%E7%BA%BF/1d562888690c564b0678aa5ce1a6cddf776746d5",
+    "section": "Step-5-Preview / DeepSWE v1.1",
+    "setting": "temperature=1.0，top_p=0.95，top_k=0，reasoning_effort=high。SWE-agent，temperature=1.0，top_p=0.95。"
+  }
+}
