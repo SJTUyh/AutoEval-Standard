@@ -1,0 +1,15 @@
+{
+  "benchmark": "DeepSWE v1.1",
+  "metric": "resolved_rate",
+  "metric_display": "Resolved",
+  "unit": "percent",
+  "median": 75.5,
+  "tolerance": null,
+  "range": null,
+  "source": {
+    "type": "wiki",
+    "url": "https://github.com/llauren48/AutoEval-Platform/wiki/%E6%B5%8B%E8%AF%84%E5%9F%BA%E7%BA%BF/1d562888690c564b0678aa5ce1a6cddf776746d5",
+    "section": "Kimi-K3.1 Pro / DeepSWE v1.1",
+    "setting": "默认 reasoning_effort=max，temperature=1.0，top_p=0.95。Claude Code。"
+  }
+}
