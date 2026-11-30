@@ -1,0 +1,16 @@
+{
+  "benchmark": "DeepSWE v1.1",
+  "metric": "resolved_rate",
+  "metric_display": "Resolved",
+  "unit": "percent",
+  "median": 58.7,
+  "tolerance": null,
+  "range": null,
+  "source": {
+    "type": "wiki",
+    "url": "https://github.com/llauren48/AutoEval-Platform/wiki/%E6%B5%8B%E8%AF%84%E5%9F%BA%E7%BA%BF/1d562888690c564b0678aa5ce1a6cddf776746d5",
+    "section": "Qwen3.8-Flash-Next / DeepSWE v1.1",
+    "setting": "Claude Code 与 mini-SWE-agent 均使用 temperature=1.0、top_p=0.95、256K 上下文。取两种脚手架的最高分，本模型的最高分来自 mini-SWE-agent。"
+  },
+  "notes": "Wiki 标注“注明来源”，原始发布位置待补。"
+}

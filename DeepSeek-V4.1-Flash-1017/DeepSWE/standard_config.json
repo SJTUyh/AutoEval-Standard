@@ -21,7 +21,8 @@
     "environment_type": "docker",
     "extra_cli_args": [
       "--ak",
-      "config={\"agent\":{\"step_limit\":500},\"model\":{\"model_class\":\"litellm\",\"model_kwargs\":{\"temperature\":1.0,\"top_p\":0.95,\"reasoning_effort\":\"max\"}}}"
-    ]
+      "config={\"agent\":{\"step_limit\":500},\"model\":{\"model_class\":\"litellm\",\"model_kwargs\":{\"temperature\":1.0,\"top_p\":1.0,\"reasoning_effort\":\"max\"}}}"
+    ],
+    "override_timeout_sec": 21600
   }
 }

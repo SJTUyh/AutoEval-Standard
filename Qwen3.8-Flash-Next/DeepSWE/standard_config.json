@@ -1,0 +1,17 @@
+{
+  "tool": "ais_bench",
+  "subcommand": "harbor_agent",
+  "params": {
+    "agent_name": "mini-swe-agent",
+    "path": "/data/deep-swe/tasks",
+    "dataset_abbr": "harbor_deepswe-v1.1",
+    "environment_type": "docker",
+    "llm_kwargs": {
+      "temperature": 1.0,
+      "top_p": 0.95
+    },
+    "model_info": {
+      "max_input_tokens": 262144
+    }
+  }
+}

@@ -1,19 +1,18 @@
 {
   "benchmark": "GPQA Diamond",
   "metric": "accuracy",
-  "metric_display": "Pass@1",
+  "metric_display": "Accuracy",
   "unit": "percent",
-  "median": 93.5,
+  "median": 89.9,
   "tolerance": 2.0,
   "range": [
-    91.5,
-    95.5
+    87.9,
+    91.9
   ],
   "source": {
-    "type": "model_card",
-    "url": "https://huggingface.co/moonshotai/Kimi-K3",
-    "section": "Evaluation Results / Reasoning & Knowledge",
-    "setting": "reasoning effort=max, temperature=1.0, top_p=0.95 (single-step task)"
-  },
-  "notes": "官方卡片 GPQA Diamond = 93.5（最大推理强度、单步任务 top_p=0.95）。本地使用 AISBench 0-shot CoT 对话模板（gpqa_gen_0_shot_cot_chat_prompt）。tolerance 取 ±2.0 个百分点。"
+    "type": "wiki",
+    "url": "https://github.com/llauren48/AutoEval-Platform/wiki/%E6%B5%8B%E8%AF%84%E5%9F%BA%E7%BA%BF/1d562888690c564b0678aa5ce1a6cddf776746d5",
+    "section": "MiniMax-M3.1-Flash / GPQA Diamond",
+    "setting": "temperature=1.0，top_p=0.95，reasoning_effort=max。"
+  }
 }
