@@ -2,14 +2,25 @@
   "tool": "ais_bench",
   "subcommand": "harbor_agent",
   "params": {
-    "agent_name": "claude-code",
+    "agent_name": "mini-swe-agent",
     "path": "/data/deep-swe/tasks",
     "dataset_abbr": "harbor_deepswe-v1.1",
     "environment_type": "docker",
+    "agent_kwargs": {
+      "config": {
+        "model": {
+          "model_class": "litellm",
+          "model_kwargs": {
+            "extra_body": {
+              "reasoning_effort": "max"
+            }
+          }
+        }
+      }
+    },
     "llm_kwargs": {
       "temperature": 1.0,
-      "top_p": 0.95,
-      "reasoning_effort": "max"
+      "top_p": 0.95
     }
   }
 }

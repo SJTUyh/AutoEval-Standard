@@ -4,8 +4,17 @@
   "params": {
     "agent_name": "mini-swe-agent",
     "agent_kwargs": {
-      "reasoning_effort": "max",
-      "version": "2.4.5"
+      "version": "2.4.5",
+      "config": {
+        "model": {
+          "model_class": "litellm",
+          "model_kwargs": {
+            "extra_body": {
+              "reasoning_effort": "max"
+            }
+          }
+        }
+      }
     },
     "llm_kwargs": {
       "max_tokens": 262144,
