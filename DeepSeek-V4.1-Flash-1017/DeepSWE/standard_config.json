@@ -4,6 +4,11 @@
   "params": {
     "n_attempts": 1,
     "max_retries": 0,
-    "timeout": 21600
+    "timeout": 21600,
+    "agent_env": {
+      "MINISWE_STEP_LIMIT": "500",
+      "MINISWE_MAX_TOKENS": "384000",
+      "MINISWE_MODEL_KWARGS": "{\"temperature\":1.0,\"top_p\":1.0,\"extra_body\":{\"reasoning_effort\":\"max\",\"thinking\":{\"type\":\"enabled\"}}}"
+    }
   }
 }
